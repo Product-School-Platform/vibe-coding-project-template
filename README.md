@@ -2,7 +2,7 @@
 
 > My final project for Product School's **AI Vibe Coding** certification. One product problem, carried from Module 2 to Module 6: each build advances the same idea along the **Confidence Line**, from a validated hypothesis to a live, measured product.
 
-This is a **template repo**. Click **Use this template → Create a new repository**, name it `my-vibe-coding-project`, and commit one module's artifact per session. **The repo is your portfolio, it shows the journey, not just the endpoint.**
+This is a **template repo**. Click **Use this template → Create a new repository**, name it `vibe-coding-project`, and commit one module's artifact per session. **The repo is your portfolio, it shows the journey, not just the endpoint.**
 
 ---
 
@@ -47,7 +47,7 @@ ___
 ## Repo structure
 
 ```
-my-vibe-coding-project/
+vibe-coding-project/
 ├── README.md                       ← this dashboard
 ├── 01-velocity/
 │   ├── prototype-v1.md             ← M1 Lab 1: first build + Show & Swap read
