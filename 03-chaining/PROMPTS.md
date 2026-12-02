@@ -10,24 +10,18 @@ _Each prompt is a reusable step. Chain them: the output of one becomes the input
 
 ### Step 1: [purpose]
 ```
-[prompt text, with {{variables}} for the parts you swap]
+[write your prompt here, use {{variables}} for the parts you swap]
 ```
-**Expects in:** _____
-**Produces out:** _____
 
 ### Step 2: [purpose]
 ```
-[prompt text]
+[write your prompt here, use {{variables}} for the parts you swap]
 ```
-**Expects in:** _____
-**Produces out:** _____
 
 ### Step 3: [purpose]
 ```
-[prompt text]
+[write your prompt here, use {{variables}} for the parts you swap]
 ```
-**Expects in:** _____
-**Produces out:** _____
 
 ## Reusable techniques learned
 
@@ -39,3 +33,11 @@ _Each prompt is a reusable step. Chain them: the output of one becomes the input
 _Where a single mega-prompt failed and chaining fixed it._
 
 _____
+
+## Show & Swap read
+
+_What my partner understood from my prompts with no explanation, and what I'll change._
+
+- **What they said each prompt does:** _____
+- **What they'd swap to reuse it:** _____
+- **What I'll tighten:** _____

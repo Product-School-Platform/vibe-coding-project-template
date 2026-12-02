@@ -17,12 +17,15 @@ _____
 
 ## v2 build
 
-- **v2 shareable link:** _____
+- **Shareable link:** _____
 - **Before → after:** _____
-- **What each pass changed:** _____
+- **What each pass changed:**
+  - _____
 
 ## Show & Swap read, round 2
 
 _A NEW partner, a blind read. What landed differently from v1?_
 
-_____
+- **Feels like a real product, or a mockup?** _____
+- **Where interactivity fell short:** _____
+- **Would they show it to a VP?** _____

@@ -18,7 +18,8 @@ _____
 
 | Area | State | Notes |
 |---|---|---|
-| _____ | solid / rough | _____ |
+| _____ | solid | _____ |
+| _____ | rough | _____ |
 
 ## Risks & assumptions for the team
 
@@ -27,5 +28,5 @@ _____
 ## How to run it
 
 ```
-[setup + run commands]
+_____
 ```
