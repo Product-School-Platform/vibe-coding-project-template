@@ -22,8 +22,8 @@ _____
 
 | # | Requirement | Priority | Acceptance criteria |
 |---|---|---|---|
-| 1 | _____ | Must | _____ |
-| 2 | _____ | Should | _____ |
+| 1 | _____ | _____ | _____ |
+| 2 | _____ | _____ | _____ |
 
 ## Data & events
 
