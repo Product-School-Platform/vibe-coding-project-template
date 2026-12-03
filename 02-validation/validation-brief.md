@@ -21,7 +21,6 @@ _____
 - [ ] Value (do they want it?)
 - [ ] Usability (can they use it?)
 - [ ] Feasibility (can we build it?)
-- [ ] Viability (should we?)
 
 ## Kill switch
 

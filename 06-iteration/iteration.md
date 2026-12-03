@@ -4,7 +4,7 @@
 
 ## What the evidence says
 
-_What real usage showed: numbers if your tool has analytics, counted behaviour if it does not. Put the signal that matters on screen._
+_What real usage showed: numbers if your tool has analytics, counted behavior if it does not. Put the signal that matters on screen._
 
 - **Primary signal:** _____
 - **What moved:** _____
